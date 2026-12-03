@@ -327,7 +327,7 @@ const KURSLAR=[
  hedef:'Psixoloqlar, loqopedlər, ergoterapevtlər və psixopedaqoqlar',
  ne:'Mərkəzin peşəkar kurslarına qeydiyyat, tədris materialları və sertifikat prosesi bir yerdə cəmlənir.',
  terkib:['Kurs qeydiyyatı və idarəetmə paneli','Azərbaycan, ingilis, rus və türk dillərində interfeys','Kursu bitirənlərə rəsmi sertifikat','Praktik və klinik məzmun'],
- qeyd:'Mərkəz klinik psixoloq Nahidə Axundova tərəfindən qurulub və idarə olunur.',
+ qeyd:'',
  linkler:[{t:'Portalı aç',u:'https://samir210-az.github.io/an-kurs-portali/'}]},
 
 {id:'cbt-kursu',ad:'Koqnitiv Davranış Terapiyası Kursu',alt:'Uşaq, yeniyetmə və böyüklər üçün 20 modul',tip:'Peşəkar kurs',
@@ -375,7 +375,7 @@ const KURSLAR=[
 
 
 const PLATFORMLAR=[
-{id:'merkez-sayti',ad:'AN Mərkəzinin saytı',alt:'Mərkəz haqqında məlumat, testlər və qeydiyyat',tip:'Sayt',
+{id:'merkez-sayti',ad:'Psixoloji mərkəz saytı',alt:'Mərkəz haqqında məlumat, testlər və qeydiyyat',tip:'Sayt',
  hedef:'Valideynlər və yeni müraciət edənlər',
  ne:'Mərkəzin xidmətlərini, necə başlamaq olduğunu, peşəkar testlərini və əlaqə məlumatlarını bir yerdə göstərən rəsmi sayt.',
  terkib:['İcma əsaslı inteqrasiya və uzaqdan dəstək haqqında','3 addımda başlanğıc: pulsuz ilkin məsləhət, peşəkar qiymətləndirmə, fərdi plan','Peşəkar testlər bölməsi','Qeydiyyat və müraciət forması'],

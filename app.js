@@ -93,7 +93,7 @@ function renderDetail(yol,id){
   const key=Object.keys(BOL).find(k=>BOL[k].yol===yol),x=key&&BOL[key].data.find(i=>i.id===id);
   if(!x){location.hash='#/';return}
   $('home').hidden=true;const d=$('detail');d.hidden=false;d.textContent='';
-  document.title=x.ad+' · AN Psixoloji';
+  document.title=x.ad+' · SECURITY GROUP';
   d.appendChild(el('a',{class:'back',href:'#/'},['← Kataloqa qayıt']));
   d.appendChild(el('div',{class:'dh'},[el('span',{class:'tag t',text:x.tip}),el('h1',{text:x.ad}),el('p',{text:x.alt})]));
   const facts=[];
@@ -121,7 +121,7 @@ function renderDetail(yol,id){
 function route(){
   const m=location.hash.match(/^#\/([tka])\/([\w-]+)$/);
   if(m)return renderDetail(m[1],m[2]);
-  document.title='AN Psixoloji · Test və kurs kataloqu';
+  document.title='Test və kurs kataloqu · SECURITY GROUP';
   renderHome();
 }
 $('q').addEventListener('input',e=>{
